@@ -30,19 +30,19 @@ Transformo processo manual em sistema que funciona sozinho. Levo o projeto de po
 ## Projetos em destaque
 
 ### ERP corporativo
-Gestão integrada em produção, com **70 módulos**, **mais de 800 telas** e **78 funções serverless**: licitações, contratos, RH, financeiro, contábil, suprimentos, jurídico, chamados, WhatsApp e BI. Permissão por tela e por ação, protegida no banco com RLS.
+Gestão integrada em produção, com **70 módulos**, **mais de 800 telas** e **78 funções serverless**: licitações, contratos, RH, financeiro, contábil, suprimentos, jurídico, chamados, WhatsApp e BI. Permissão por tela e por ação, protegida no banco com RLS.<br>
 `React` `TypeScript` `Supabase` `PostgreSQL` `Edge Functions`
 
 ### [AppBarber](https://appbarber.discloud.dev)
-SaaS de agendamento para barbearias: busca no mapa, agenda online, painel de gestão e um atendente com IA que consulta horários e agenda 24 horas por dia.
+SaaS de agendamento para barbearias: busca no mapa, agenda online, painel de gestão e um atendente com IA que consulta horários e agenda 24 horas por dia.<br>
 `Next.js` `Prisma` `PostgreSQL` `Supabase` `IA`
 
 ### [Otamashis](https://otamashis.online)
-Plataforma de comunicação em tempo real com servidores, canais, chat, voz, vídeo e compartilhamento de tela. Versão web e app para Windows.
+Plataforma de comunicação em tempo real com servidores, canais, chat, voz, vídeo e compartilhamento de tela. Versão web e app para Windows.<br>
 `Node.js` `WebRTC` `PostgreSQL`
 
 ### [AppTasu](https://apptasu.online)
-Finanças, tarefas e rede social em um só app, com login único compartilhado entre os meus aplicativos.
+Finanças, tarefas e rede social em um só app, com login único compartilhado entre os meus aplicativos.<br>
 `React` `TypeScript` `Supabase` `Capacitor`
 
 > A maior parte do meu código fica em repositórios privados, porque são sistemas de clientes ou produtos em operação. Posso mostrar em uma conversa.
@@ -51,37 +51,45 @@ Finanças, tarefas e rede social em um só app, com login único compartilhado e
 
 **Front-end**
 
+<p>
 <img alt="React" src="https://img.shields.io/badge/React-0b0b0c?style=for-the-badge&logo=react&logoColor=61DAFB">
 <img alt="Next.js" src="https://img.shields.io/badge/Next.js-0b0b0c?style=for-the-badge&logo=nextdotjs&logoColor=white">
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0b0b0c?style=for-the-badge&logo=typescript&logoColor=3178C6">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0b0b0c?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
 <img alt="Vite" src="https://img.shields.io/badge/Vite-0b0b0c?style=for-the-badge&logo=vite&logoColor=646CFF">
 <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0b0b0c?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4">
+</p>
 
 **Back-end**
 
+<p>
 <img alt="Node.js" src="https://img.shields.io/badge/Node.js-0b0b0c?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E">
 <img alt="Express" src="https://img.shields.io/badge/Express-0b0b0c?style=for-the-badge&logo=express&logoColor=white">
 <img alt="Python" src="https://img.shields.io/badge/Python-0b0b0c?style=for-the-badge&logo=python&logoColor=3776AB">
 <img alt="Flask" src="https://img.shields.io/badge/Flask-0b0b0c?style=for-the-badge&logo=flask&logoColor=white">
 <img alt="PHP" src="https://img.shields.io/badge/PHP-0b0b0c?style=for-the-badge&logo=php&logoColor=777BB4">
 <img alt="Prisma" src="https://img.shields.io/badge/Prisma-0b0b0c?style=for-the-badge&logo=prisma&logoColor=white">
+</p>
 
 **Dados e infraestrutura**
 
+<p>
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0b0b0c?style=for-the-badge&logo=postgresql&logoColor=4169E1">
 <img alt="MySQL" src="https://img.shields.io/badge/MySQL-0b0b0c?style=for-the-badge&logo=mysql&logoColor=4479A1">
 <img alt="Supabase" src="https://img.shields.io/badge/Supabase-0b0b0c?style=for-the-badge&logo=supabase&logoColor=3FCF8E">
 <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-0b0b0c?style=for-the-badge&logo=githubactions&logoColor=2088FF">
 <img alt="Git" src="https://img.shields.io/badge/Git-0b0b0c?style=for-the-badge&logo=git&logoColor=F05032">
+</p>
 
 **Integrações e IA**
 
+<p>
 <img alt="WhatsApp API" src="https://img.shields.io/badge/WhatsApp%20API-0b0b0c?style=for-the-badge&logo=whatsapp&logoColor=25D366">
 <img alt="Meta" src="https://img.shields.io/badge/Meta-0b0b0c?style=for-the-badge&logo=meta&logoColor=0467DF">
 <img alt="Pix" src="https://img.shields.io/badge/Pix-0b0b0c?style=for-the-badge&logo=pix&logoColor=32BCAD">
 <img alt="LLMs e agentes" src="https://img.shields.io/badge/LLMs%20e%20agentes-0b0b0c?style=for-the-badge">
 <img alt="WebRTC" src="https://img.shields.io/badge/WebRTC-0b0b0c?style=for-the-badge&logo=webrtc&logoColor=white">
+</p>
 
 ## Vamos conversar
 
