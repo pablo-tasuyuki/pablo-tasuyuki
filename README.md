@@ -4,7 +4,7 @@
 <a href="https://pablotasuyuki.online"><img alt="Portfólio" src="https://img.shields.io/badge/Portfólio-0b0b0c?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/pablotasuyuki/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 <a href="https://www.instagram.com/dev.tasu/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-<a href="https://www.workana.com/freelancer/790c9f9dc6d75cdfa8193fd9f2ffdade"><img alt="Workana" src="https://img.shields.io/badge/Workana-1D6FE0?style=for-the-badge"></a>
+<a href="https://www.workana.com/freelancer/7ade24e01bd3727d9142ec8f31bf828d"><img alt="Workana" src="https://img.shields.io/badge/Workana-1D6FE0?style=for-the-badge"></a>
 <a href="https://x.com/PabloTasuyuki"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 <a href="https://wa.me/5551997395967"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
 </p>
@@ -95,4 +95,4 @@ Finanças, tarefas e rede social em um só app, com login único compartilhado e
 
 Tem um processo que toma tempo demais na tua empresa? Me conta qual é e eu te digo como dá para automatizar.
 
-**[Chamar no WhatsApp](https://wa.me/5551997395967)** · **[Ver portfólio](https://pablotasuyuki.online)** · **[Contratar pela Workana](https://www.workana.com/freelancer/790c9f9dc6d75cdfa8193fd9f2ffdade)**
+**[Chamar no WhatsApp](https://wa.me/5551997395967)** · **[Ver portfólio](https://pablotasuyuki.online)** · **[Contratar pela Workana](https://www.workana.com/freelancer/7ade24e01bd3727d9142ec8f31bf828d)**
